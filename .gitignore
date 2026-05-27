@@ -1,0 +1,7 @@
+testfolder/test123.txt
+
+# venv
+venv/
+.venv
+
+testfolder
